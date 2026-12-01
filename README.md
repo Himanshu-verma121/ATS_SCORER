@@ -15,6 +15,10 @@
 
 ---
 
+## Live Demo
+
+[Open ATS Resume Scorer](https://atsscorer-eynohmbf3b2pxdtcqfmnqh.streamlit.app/)
+
 ## Overview
 
 ATS Resume Scorer analyzes resume structure, content, skills, and keyword coverage to provide a structured view of compatibility with Applicant Tracking System (ATS) conventions. Users can optionally provide a job description for a targeted comparison, including matched and missing keywords and a skills gap.
