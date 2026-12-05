@@ -22,4 +22,4 @@ groq>=0.13
 PyJWT[crypto]>=2.8           
 streamlit>=1.32
 requests>=2.31
-supabase>=2.4 
+supabase==2.15.3
