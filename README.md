@@ -19,6 +19,20 @@
 
 [Open ATS Resume Scorer](https://atsscorer-eynohmbf3b2pxdtcqfmnqh.streamlit.app/)
 
+## Demo & Screenshots
+
+The live application is available above. Screenshots can be added to `docs/images/` using the filenames below.
+
+| Screen | Screenshot file |
+|---|---|
+| Dashboard | `docs/images/dashboard.png` |
+| Resume Upload | `docs/images/resume-upload.png` |
+| Analysis Results | `docs/images/analysis-results.png` |
+| Job Description Match | `docs/images/job-description-match.png` |
+| Pdf Report | `docs/images/pdf-report.png` |
+
+> **Screenshot setup:** Create the `docs/images/` folder if it does not exist, add the screenshots using these exact filenames, and then embed them here with Markdown image links. No screenshot image files are currently present in this repository's tracked image assets for this demo section.
+
 ## Overview
 
 ATS Resume Scorer analyzes resume structure, content, skills, and keyword coverage to provide a structured view of compatibility with Applicant Tracking System (ATS) conventions. Users can optionally provide a job description for a targeted comparison, including matched and missing keywords and a skills gap.
