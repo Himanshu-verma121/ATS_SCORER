@@ -17,13 +17,21 @@
 
 ## Live Demo
 
-[Open ATS Resume Scorer](https://atsscorer-eynohmbf3b2pxdtcqfmnqh.streamlit.app/)
+[Live App:  ATS Resume Scorer](https://atsscorer-eynohmbf3b2pxdtcqfmnqh.streamlit.app/)
+
+---
 
 ## Screenshots
+<img width="1904" height="861" alt="Screenshot 2026-12-07 013543" src="https://github.com/user-attachments/assets/3aa836b3-4d9f-4f59-9964-d20a857d437c" />
+<img width="1862" height="794" alt="Screenshot 2026-12-07 013718" src="https://github.com/user-attachments/assets/69a8080c-4551-40cb-aad2-0d2cf8927a9e" />
+<img width="1546" height="488" alt="Screenshot 2026-12-07 013740" src="https://github.com/user-attachments/assets/0089674d-2ea2-4fa6-bf2a-5e5e7b23684e" />
+<img width="1573" height="873" alt="Screenshot 2026-12-07 013812" src="https://github.com/user-attachments/assets/78cd2c5d-0271-4094-85f9-59782d8d6f84" />
+<img width="1582" height="729" alt="Screenshot 2026-12-07 013838" src="https://github.com/user-attachments/assets/233119ea-b870-415d-be83-87f5efcf4f3a" />
+<img width="1557" height="715" alt="Screenshot 2026-12-07 013903" src="https://github.com/user-attachments/assets/6e3c1ea8-63bc-46f2-b3e3-b490f401be12" />
+<img width="1021" height="284" alt="Screenshot 2026-12-07 013916" src="https://github.com/user-attachments/assets/091b7d4f-7182-4d06-bf80-d2fbe4509765" />
+<img width="1537" height="797" alt="Screenshot 2026-12-07 014035" src="https://github.com/user-attachments/assets/eb142153-1482-4e32-9bd7-1412bf06c4bb" />
+<img width="1903" height="919" alt="Screenshot 2026-12-07 013943" src="https://github.com/user-attachments/assets/e31dbf32-fd86-40cf-b034-df959bad6ff5" />
 
-To add screenshots, open this README on GitHub and click the pencil (**Edit**) button. Drag and drop your screenshots directly into this section. GitHub will upload each image and insert its Markdown link automatically.
-
-<!-- Drag and drop ATS Scorer screenshots below this line. -->
 
 ## Overview
 
